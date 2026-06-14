@@ -1,0 +1,11 @@
+plugins {
+    // Apply the SonarQube plugin at the root level
+    id "org.sonarqube" version "7.3.1.8318"
+}
+
+sonar {
+    properties {
+        property "sonar.projectKey", "com.devops.app:gradle-devops-project"
+        property "sonar.projectName", "gradle-devops-project"
+    }
+}
